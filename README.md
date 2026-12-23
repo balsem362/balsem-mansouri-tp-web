@@ -7,7 +7,7 @@ Dépôt contenant mes travaux pratiques Web (HTML, CSS, JavaScript) — ESEN La 
 - Site principal : https://balsem362.github.io/balsem-mansouri-tp-web/
 - Projet Restaurant : https://balsem362.github.io/balsem-mansouri-tp-web/restaurant/[cite: 150]
 - Projet Convertisseur : https://balsem362.github.io/balsem-mansouri-tp-web/convertisseur/[cite: 150]
-- Projet Jeu Pierre–Feuille–Ciseaux : https://balsem362.github.io/balsem-mansouri-tp-web/pierre-feuille-ciseaux/[cite: 150]
+- Projet Jeu Pierre–Feuille–Ciseaux : [https://balsem362.github.io/balsem-mansouri-tp-web/pierre-feuille-ciseaux/](https://balsem362.github.io/balsem-mansouri-tp-web/pierre-feuille-ciseaux/)
 
 ## Structure du dépôt
 
