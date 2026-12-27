@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List — TP Programmation Web</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1>Ma To-Do List</h1>
+      <p class="subtitle">Gestion de tâches avec sauvegarde locale</p>
+    </header>
+
+    <main>
+      <section class="task-form-section" aria-label="Ajouter une tâche">
+        <form id="task-form" class="task-form">
+          <label for="task-input" class="visually-hidden">Nouvelle tâche</label>
+          <input
+            type="text"
+            id="task-input"
+            name="task"
+            placeholder="Ajouter une nouvelle tâche..."
+            autocomplete="off"
+            required
+          >
+          <button type="submit" class="btn btn-primary">Ajouter</button>
+        </form>
+        <p id="error-message" class="error-message" role="alert" aria-live="polite"></p>
+      </section>
+
+      <section class="filters-section" aria-label="Filtrer les tâches">
+        <div class="filters" role="group" aria-label="Filtres d'affichage">
+          <button type="button" class="filter-btn is-active" data-filter="all">Toutes</button>
+          <button type="button" class="filter-btn" data-filter="active">Actives</button>
+          <button type="button" class="filter-btn" data-filter="completed">Terminées</button>
+        </div>
+      </section>
+
+      <section class="tasks-section" aria-label="Liste des tâches">
+        <ul id="task-list" class="task-list"></ul>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p id="remaining-count" class="remaining-count">0 tâche restante</p>
+      <button type="button" id="clear-completed-btn" class="btn btn-secondary">
+        Supprimer terminées
+      </button>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+:root {
+    --bg-color: #f4f6f9;
+    --card-bg: #ffffff;
+    --text-color: #1f2937;
+    --muted-color: #6b7280;
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+    --danger-color: #dc2626;
+    --border-color: #e5e7eb;
+    --radius: 10px;
+  }
+  
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    padding: 1.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+  }
+  
+  .app-container {
+    width: 100%;
+    max-width: 600px;
+    background-color: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 1.75rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    align-self: flex-start;
+  }
+  
+  .app-header {
+    margin-bottom: 1.25rem;
+  }
+  
+  .app-header h1 {
+    margin: 0 0 0.25rem;
+    font-size: 1.75rem;
+  }
+  
+  .subtitle {
+    margin: 0;
+    color: var(--muted-color);
+    font-size: 0.95rem;
+  }
+  
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  
+  .task-form {
+    display: flex;
+    gap: 0.6rem;
+  }
+  
+  .task-form input {
+    flex: 1;
+    padding: 0.75rem 0.9rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+  
+  .task-form input:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 1px;
+  }
+  
+  .btn {
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+  
+  .btn-primary {
+    background-color: var(--primary-color);
+    color: #ffffff;
+  }
+  
+  .btn-primary:hover {
+    background-color: var(--primary-hover);
+  }
+  
+  .btn-secondary {
+    background-color: #eef2ff;
+    color: var(--primary-color);
+    padding: 0.5rem 0.8rem;
+    font-size: 0.875rem;
+  }
+  
+  .error-message {
+    min-height: 1.2rem;
+    margin: 0.4rem 0 0;
+    color: var(--danger-color);
+    font-size: 0.875rem;
+  }
+  
+  .filters {
+    display: flex;
+    gap: 0.5rem;
+    margin: 1rem 0;
+    flex-wrap: wrap;
+  }
+  
+  .filter-btn {
+    background-color: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--muted-color);
+    border-radius: 999px;
+    padding: 0.4rem 0.9rem;
+    cursor: pointer;
+  }
+  
+  .filter-btn.is-active {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #ffffff;
+  }
+  
+  .task-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  
+  .task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.75rem 0.9rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+  }
+  
+  .task-main {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    flex: 1;
+    min-width: 0;
+  }
+  
+  .task-text {
+    word-break: break-word;
+  }
+  
+  .task-item.is-completed .task-text {
+    text-decoration: line-through;
+    color: var(--muted-color);
+  }
+  
+  .task-edit-input {
+    flex: 1;
+    padding: 0.4rem 0.6rem;
+    border: 1px solid var(--primary-color);
+    border-radius: 6px;
+    font-size: 0.95rem;
+  }
+  
+  .task-actions {
+    display: flex;
+    gap: 0.4rem;
+  }
+  
+  .action-btn {
+    background-color: transparent;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 0.35rem 0.6rem;
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+  
+  .delete-btn {
+    color: var(--danger-color);
+    border-color: #fecaca;
+  }
+  
+  .app-footer {
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+  
+  .remaining-count {
+    margin: 0;
+    color: var(--muted-color);
+    font-size: 0.9rem;
+  }
+  
+  @media (max-width: 480px) {
+    body {
+      padding: 0.75rem;
+    }
+  
+    .task-form {
+      flex-direction: column;
+    }
+  
+    .task-item {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  
+    .task-actions {
+      justify-content: flex-end;
+    }
+  }
